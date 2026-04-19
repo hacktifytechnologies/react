@@ -1,0 +1,7 @@
+services:
+  web:
+    image: hacktifytechnologies/hacktify-nextjs:latest
+    container_name: hacktify-nextjs
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
